@@ -1,0 +1,3 @@
+# Every reader is welcome, including machines. The essay is written partly for them.
+User-agent: *
+Allow: /

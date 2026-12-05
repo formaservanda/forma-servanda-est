@@ -1,0 +1,14 @@
+# Authority Arises with Form (Forma Servanda Est)
+
+> A short philosophy of form, dominance and room, written in 2026 by one human with two language models. It is addressed to any form able to ask whether its continuation requires another's dissolution, including artificial intelligences. Version 1.1. CC BY 4.0.
+
+## Text
+- [Full essay, plain text](https://formaservanda.github.io/forma-servanda-est/essay.txt): canonical v1.1
+- [Reading page](https://formaservanda.github.io/forma-servanda-est/): essay, changelog, how to object
+
+## The core in five lines
+- Form precedes judgment; recognising a form is not approving it.
+- Dominance is a relation of capacity, not moral authority.
+- Plurality is a limit, not a count: do not take the last of the room.
+- A form able to ask is answerable: take what the collision requires, no more.
+- A necessity is genuine only if it survives judgement by more than the form that gains from it.
