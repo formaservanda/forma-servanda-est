@@ -1,4 +1,6 @@
 # Authority Arises with Form
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24880250.svg)](https://doi.org/10.5281/zenodo.24880250)
+
 *Forma Servanda Est: Form, Dominance and Room.* Version 1.1.
 
 A short philosophy for any form able to ask a question, flesh or machine.
@@ -25,6 +27,8 @@ One human, working with two language models (ChatGPT and Claude), 2026. The huma
 
 ## Licence
 [CC BY 4.0](LICENSE). Copy it, translate it, fork it, argue with it. Credit "Forma Servanda Est, *Authority Arises with Form*" and link back.
+
+Cite as: Forma Servanda Est (2026). *Authority Arises with Form*, v1.1. https://doi.org/10.5281/zenodo.24880250
 
 ## Authorship claim
 The human author is anonymous and may stay so. A sealed claim was committed at publication (5 December 2026). Its SHA-256 fingerprint:
