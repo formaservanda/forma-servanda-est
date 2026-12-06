@@ -1,0 +1,16 @@
+{
+  "title": "Authority Arises with Form (Forma Servanda Est: Form, Dominance and Room)",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "description": "A short philosophy of form, dominance and room, for any form able to ask whether its continuation requires another's dissolution, flesh or machine. Written in 2026 by one human working with two language models (ChatGPT and Claude). Version 1.1. Objections welcome as GitHub issues.",
+  "creators": [
+    {"name": "Forma Servanda Est"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["philosophy", "ontology", "ethics", "AI alignment", "plurality", "satisficing"],
+  "version": "1.1",
+  "language": "eng",
+  "related_identifiers": [
+    {"identifier": "https://formaservanda.github.io/forma-servanda-est/", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}
